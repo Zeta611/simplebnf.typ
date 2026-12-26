@@ -34,12 +34,13 @@
   lhs,
   annot: none,
   delim: $::=$,
+  pad-sym: $|$,
   ..rhs,
 ) = {
   let pad = (
     none,
     none,
-    $|$,
+    pad-sym,
   )
   let rhses = rhs.pos().flatten().chunks(2).intersperse(pad)
   (

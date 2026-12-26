@@ -61,6 +61,24 @@ Below are some examples using simplebnf.
 
 ![System F](./examples/system-f.svg)
 
+```typst
+#bnf(
+  Prod(
+    text(fill: green)[$e$],
+    annot: text(fill: green)[$sans("Expr")$],
+    delim: text(fill: green)[$::=$],
+    pad-sym: text(fill: green)[$|$],
+    {
+      Or[#text(fill: green)[$x$]][#text(fill: green)[_variable_]]
+      Or[#text(fill: green)[$λ x. e$]][#text(fill: green)[_abstraction_]]
+      Or[#text(fill: green)[$e$ $e$]][#text(fill: green)[_application_]]
+    },
+  ),
+)
+```
+
+![Green](./examples/green.svg)
+
 The example below uses a `(y: 0.6em,)` inset dictionary to specify larger vertical spacing between entries. This is useful if your rules use superscripts heavily.
 
 ```typst
